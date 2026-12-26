@@ -13,4 +13,4 @@ This repository holds the physical side of the project:
 
 **All rights reserved.** These designs are public for viewing only. Nothing
 here may be copied, manufactured, modified, distributed, or used without
-prior written permission. See [LICENSE](LICENSE) for the full terms.
+the Apache License 2.0. See [LICENSE](LICENSE) for the full terms.
